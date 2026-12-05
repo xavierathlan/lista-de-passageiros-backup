@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informações institucionais da integração de backup do Lista de Passageiros.">
+    <title>Lista de Passageiros Backup</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 48px 24px;
+            text-align: center;
+        }
+
+        header h1 { margin: 0; }
+
+        main {
+            max-width: 900px;
+            margin: 32px auto;
+            padding: 32px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px #0000000d;
+        }
+
+        h2 { color: #0f172a; }
+
+        a {
+            color: #1d4ed8;
+            overflow-wrap: anywhere;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px;
+            color: #475569;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Lista de Passageiros Backup</h1>
+    <p>Integração de armazenamento e recuperação de backups</p>
+</header>
+
+<main>
+    <h2>Sobre a integração</h2>
+
+    <p>
+        Lista de Passageiros Backup é uma integração destinada
+        ao armazenamento externo e à recuperação de cópias
+        de segurança do sistema Lista de Passageiros.
+    </p>
+
+    <h2>Integração com o Google Drive</h2>
+
+    <p>
+        A integração utiliza a API do Google Drive e o Rclone
+        para transferir arquivos de backup criptografados,
+        mediante autorização OAuth 2.0 da conta responsável.
+    </p>
+
+    <p>
+        O acesso solicitado utiliza o escopo drive.file,
+        limitado aos arquivos autorizados para esta integração.
+    </p>
+
+    <h2>Segurança</h2>
+
+    <ul>
+        <li>Criptografia dos backups antes da transferência.</li>
+        <li>Verificação de integridade dos arquivos.</li>
+        <li>Controle de acesso mediante autorização OAuth.</li>
+        <li>Armazenamento separado das chaves de criptografia.</li>
+        <li>Recuperação controlada das cópias de segurança.</li>
+    </ul>
+
+    <h2>Finalidade</h2>
+
+    <p>
+        A integração destina-se ao uso operacional autorizado
+        pelos responsáveis pela manutenção do sistema.
+        Não constitui um serviço público de armazenamento.
+    </p>
+
+    <h2>Contato</h2>
+
+    <p>
+        <a href="mailto:lp.master.teste@gmail.com">
+            lp.master.teste@gmail.com
+        </a>
+    </p>
+
+    <h2>Documentos institucionais</h2>
+
+    <nav>
+        <a href="privacidade.html">Política de Privacidade</a>
+        <a href="termos.html">Termos de Utilização</a>
+    </nav>
+</main>
+
+<footer>
+    © 2026 Lista de Passageiros Backup.
+</footer>
+
+</body>
+</html>
